@@ -72,7 +72,9 @@ function renderProducts() {
     const card = document.createElement("article");
     card.className = "product-card";
     card.innerHTML = `
-      <div class="product-img">${p.icon}</div>
+      <div class="product-img">
+        <img src="${p.image}" alt="${p.name}" loading="lazy" onerror="this.remove(); this.parentElement.textContent='${p.icon}';" />
+      </div>
       <div class="product-body">
         <span class="product-cat">${p.category}</span>
         <h3 class="product-name">${p.name}</h3>
