@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ur">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Commander City Home Store</title>
+  <meta name="description" content="Commander City Home Store - ghar ki behtareen cheezain, modern furniture aur decor." />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="index.html" class="logo">Commander <span>City</span></a>
+      <nav class="main-nav">
+        <a href="#products">Products</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+        <button id="cartBtn" class="cart-btn" aria-label="Cart kholen">
+          Cart <span id="cartCount" class="cart-count">0</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-text container">
+      <p class="eyebrow">Commander City Home Store</p>
+      <h1>Apne ghar ko ek naya andaz dein</h1>
+      <p class="lead">Modern furniture, kitchen aur decor — sab kuch ek jagah. Ghar baithe order karein.</p>
+      <a href="#products" class="btn btn-primary">Shopping Shuru Karein</a>
+    </div>
+    <div id="hero3d" class="hero-3d" aria-label="3D showcase"></div>
+  </section>
+
+  <main class="container">
+    <section id="products" class="section">
+      <div class="section-head">
+        <h2>Hamare Products</h2>
+        <div class="toolbar">
+          <input type="search" id="searchInput" placeholder="Product dhoondhein..." aria-label="Search" />
+          <select id="categoryFilter" aria-label="Category">
+            <option value="all">Sab Categories</option>
+          </select>
+        </div>
+      </div>
+      <div id="productGrid" class="product-grid"></div>
+      <p id="emptyMsg" class="empty-msg" hidden>Koi product nahi mila.</p>
+    </section>
+
+    <section id="about" class="section about">
+      <h2>Commander City ke Bare Mein</h2>
+      <p>Commander City Home Store ek bharosemand jagah hai jahan aapko quality furniture, kitchen ka saman aur ghar sajaane ki cheezain mil sakti hain. Hum fast delivery aur asaan return policy ke saath aapki khidmat karte hain.</p>
+    </section>
+
+    <section id="contact" class="section contact">
+      <h2>Rabta Karein</h2>
+      <p>Email: support@commandercity.store</p>
+      <p>Phone: +92 300 0000000</p>
+      <p>Address: Commander City, Main Market</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> Commander City Home Store. Sab huqooq mehfooz hain.</p>
+    </div>
+  </footer>
+
+  <!-- Cart Drawer -->
+  <aside id="cartDrawer" class="cart-drawer" aria-hidden="true">
+    <div class="cart-head">
+      <h3>Aapka Cart</h3>
+      <button id="closeCart" class="icon-btn" aria-label="Band karein">&times;</button>
+    </div>
+    <div id="cartItems" class="cart-items"></div>
+    <div class="cart-foot">
+      <p>Total: <strong id="cartTotal">Rs 0</strong></p>
+      <button id="checkoutBtn" class="btn btn-primary full">Order Karein</button>
+    </div>
+  </aside>
+  <div id="overlay" class="overlay" hidden></div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
